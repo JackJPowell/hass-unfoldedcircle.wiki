@@ -18,7 +18,11 @@
 
 
 ## I can't share entities with my Remote
-- Click Configure and select the first option
+- Click Configure 
+
+![CleanShot 2025-02-22 at 12 12 54](https://github.com/user-attachments/assets/196905bf-b794-4bb6-af88-3eab49ecfd0f)
+
+- Select the first option
 
 ![CleanShot 2025-02-22 at 12 13 30](https://github.com/user-attachments/assets/0cd99358-fee9-40bb-9cd3-cdce90978d06)
 
