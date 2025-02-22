@@ -1,1 +1,5 @@
-Use the sidebar to the right to navigate to the type of problem you are experiencing
+# What do you need help with today?
+
+[An Error in Home Assistant](https://github.com/JackJPowell/hass-unfoldedcircle/wiki/Errors-in-Home-Assistant)
+
+[An Error on the Remote](https://github.com/JackJPowell/hass-unfoldedcircle/wiki/Errors-in-Remote)
