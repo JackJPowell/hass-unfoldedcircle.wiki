@@ -1,0 +1,1 @@
+## Errors in Home Assistant
