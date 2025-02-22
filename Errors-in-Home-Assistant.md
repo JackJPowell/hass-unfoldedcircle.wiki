@@ -5,7 +5,8 @@
 
 ![CleanShot 2025-02-22 at 12 12 54](https://github.com/user-attachments/assets/196905bf-b794-4bb6-af88-3eab49ecfd0f)
 - If you see the prompt below, verify the IP / Hostname is correct.
-- If it is, you likely need to reauthenticate.
+- If it is, __ensure your Remote is awake__
+- If it is, you likely need to re-authenticate.
 
 ![CleanShot 2025-02-22 at 12 15 59](https://github.com/user-attachments/assets/a9253875-fbdf-41b3-a9fb-8e5eac6a987d)
 
@@ -13,10 +14,10 @@
 
 ![CleanShot 2025-02-22 at 12 17 40](https://github.com/user-attachments/assets/a48d9d15-c873-461e-9393-1a68f8556b85)
 
-- You'll then have a new repair to address to resupply the Remote's PIN. Complete the repairs to re-establish the connection.
+- You'll then have a new repair to resupply your Remote's PIN. Complete the repairs to re-establish the connection.
 
 
-## I can't share entities with the Remote
+## I can't share entities with my Remote
 - Click Configure and select the first option
 
 ![CleanShot 2025-02-22 at 12 13 30](https://github.com/user-attachments/assets/0cd99358-fee9-40bb-9cd3-cdce90978d06)
@@ -35,7 +36,7 @@
 
 - Click ``Configure`` and reselect the first option and you should see a screen like this.
   - If not, go to the remote's web configurator, then to the integrations tab, select ``Home Assistant`` and ``Start Setup``.
-  - Run through the setup. On the second screen double check the ws address matches what you supplied in the previous step.
+  - Run through the setup. On the second screen double check the websocket address matches what you supplied in the previous step.
   - Then return back to Home Assistant
 
 ![CleanShot 2025-02-22 at 12 30 50](https://github.com/user-attachments/assets/00c0f6fd-0c4a-4eed-83c8-225188a96b87)
