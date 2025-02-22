@@ -1,4 +1,8 @@
 ## How to share entities with your Remote
+- Verify you are running > v.0.14
+
+![CleanShot 2025-02-22 at 13 07 50](https://github.com/user-attachments/assets/153a840e-bbff-4a17-b2db-47646921ef60)
+
 - Click Configure
 
 ![CleanShot 2025-02-22 at 12 12 54](https://github.com/user-attachments/assets/196905bf-b794-4bb6-af88-3eab49ecfd0f)
